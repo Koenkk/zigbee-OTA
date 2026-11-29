@@ -4305,5 +4305,15 @@
     "otaHeaderString": "Aqara OTA Image",
     "modelId": "lumi.sensor_ht.agl001",
     "releaseNotes": "Fixes integer-truncated temperature/humidity reports being interleaved with precise ones"
+  },
+  {
+    "fileName": "mini-zbdim_v1.0.5.ota",
+    "fileVersion": 4101,
+    "fileSize": 236032,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Sonoff/mini-zbdim_v1.0.5.ota",
+    "imageType": 69,
+    "manufacturerCode": 4742,
+    "sha512": "88cf2b860f2929c6d0f4b2b3ac44b4b00b391e13938203ac4f9aacf3727ee59afff7080ba54cb41797f130ae93b30c4a16cd726545d7e173c76bcc22d8afc30c",
+    "otaHeaderString": "vers:00001005,00001102\n"
   }
 ]
