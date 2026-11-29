@@ -8354,19 +8354,6 @@
     "otaHeaderString": "test"
   },
   {
-    "fileName": "20260518142429_OTA_lumi.sensor_ht.agl001_0.0.0_1641_20260518_0DFD70.ota",
-    "fileVersion": 4137,
-    "fileSize": 624570,
-    "originalUrl": "https://cdn.aqara.com/cdn/opencloud-product/mainland/product-firmware/prd/lumi.sensor_ht.agl001/20260518142429_OTA_lumi.sensor_ht.agl001_0.0.0_1641_20260518_0DFD70.ota",
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Lumi/20260518142429_OTA_lumi.sensor_ht.agl001_0.0.0_1641_20260518_0DFD70.ota",
-    "imageType": 9744,
-    "manufacturerCode": 4447,
-    "sha512": "be31d72eb21ee697bd826857044a0de057c27ab089dd386e7edbd0c4157c0fba1492271396f92ce4c3dc7bc49a3ae471d2a4c6aae644346f0daba4af5a424ba9",
-    "otaHeaderString": "Aqara OTA Image",
-    "modelId": "lumi.sensor_ht.agl001",
-    "releaseNotes": "Fixes integer-truncated temperature/humidity reports being interleaved with precise ones"
-  },
-  {
     "fileName": "20231222195103_lumi.light.acn023_0.0.0_0041_20231220_20F906.ota",
     "fileVersion": 41,
     "fileSize": 317900,
@@ -12027,5 +12014,17 @@
       "ShinaSystem"
     ],
     "releaseNotes": "V5.00: power-factor based relay OFF timing for inductive loads"
+  },
+  {
+    "fileName": "20261125225057_lumi.sensor_ht.agl001_0.0.0_1643_encrypt.ota",
+    "fileVersion": 4139,
+    "fileSize": 642218,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Lumi/20261125225057_lumi.sensor_ht.agl001_0.0.0_1643_encrypt.ota",
+    "imageType": 9744,
+    "manufacturerCode": 4447,
+    "sha512": "beddb4fdc3fad604078489692ac0da34f41c016377eb561ecc07323c30d351a9ebf3232f8caa02852cd629142ee379c74c6fb0c646bd14c1e1801ab710b8afa5",
+    "otaHeaderString": "Aqara OTA Image",
+    "modelId": "lumi.sensor_ht.agl001",
+    "releaseNotes": "Add new Thermostat Mode attributes, fix floating point setpoint, define supported hvac_modes & fan_modes"
   }
 ]

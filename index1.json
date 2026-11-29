@@ -4292,5 +4292,18 @@
     "manufacturerCode": 4151,
     "sha512": "bd2d9591d8c92655e42d30d9ade3772f6c7a32adf2126aa049b613f77cdb6965ca6ad3c13b5449bd9b8b79f0a09a26d5cd299670212cf21a89884f0a7f4ff4f6",
     "otaHeaderString": "DR1175r1v02--JN5169--ENCRYPTED00"
+  },
+  {
+    "fileName": "20260518142429_OTA_lumi.sensor_ht.agl001_0.0.0_1641_20260518_0DFD70.ota",
+    "fileVersion": 4137,
+    "fileSize": 624570,
+    "originalUrl": "https://cdn.aqara.com/cdn/opencloud-product/mainland/product-firmware/prd/lumi.sensor_ht.agl001/20260518142429_OTA_lumi.sensor_ht.agl001_0.0.0_1641_20260518_0DFD70.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Lumi/20260518142429_OTA_lumi.sensor_ht.agl001_0.0.0_1641_20260518_0DFD70.ota",
+    "imageType": 9744,
+    "manufacturerCode": 4447,
+    "sha512": "be31d72eb21ee697bd826857044a0de057c27ab089dd386e7edbd0c4157c0fba1492271396f92ce4c3dc7bc49a3ae471d2a4c6aae644346f0daba4af5a424ba9",
+    "otaHeaderString": "Aqara OTA Image",
+    "modelId": "lumi.sensor_ht.agl001",
+    "releaseNotes": "Fixes integer-truncated temperature/humidity reports being interleaved with precise ones"
   }
 ]
