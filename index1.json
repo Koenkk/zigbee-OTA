@@ -4315,5 +4315,67 @@
     "manufacturerCode": 4742,
     "sha512": "88cf2b860f2929c6d0f4b2b3ac44b4b00b391e13938203ac4f9aacf3727ee59afff7080ba54cb41797f130ae93b30c4a16cd726545d7e173c76bcc22d8afc30c",
     "otaHeaderString": "vers:00001005,00001102\n"
+  },
+  {
+    "fileName": "20260723150440_OTA_lumi.models.4447_14469_0.0.0_2929_20260722_5E0AC1.ota",
+    "fileVersion": 7453,
+    "fileSize": 830890,
+    "originalUrl": "https://cdn.aqara.com/cdn/opencloud-product/mainland/product-firmware/prd/lumi.models.4447_14469/20260723150440_OTA_lumi.models.4447_14469_0.0.0_2929_20260722_5E0AC1.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Lumi/20260723150440_OTA_lumi.models.4447_14469_0.0.0_2929_20260722_5E0AC1.ota",
+    "imageType": 56224,
+    "manufacturerCode": 4447,
+    "sha512": "9456010c25850103199b9eb46c8f0615bce82961deb8e8af2268a3229915c04ee92950a07cf0b1be30279be2ce50a0424b6b659fd9e6fd73ac5af2352df44f41",
+    "otaHeaderString": "Aqara OTA Image",
+    "modelId": "lumi.models.4447_14469",
+    "releaseNotes": "Curtain Controller C100"
+  },
+  {
+    "fileName": "20261012104612_OTA_lumi.models.4447_6212_0.0.0_0034_20261010_8F62E0.ota",
+    "fileVersion": 34,
+    "fileSize": 798398,
+    "originalUrl": "https://cdn.aqara.com/cdn/opencloud-product/mainland/product-firmware/prd/lumi.models.4447_6212/20261012104612_OTA_lumi.models.4447_6212_0.0.0_0034_20261010_8F62E0.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Lumi/20261012104612_OTA_lumi.models.4447_6212_0.0.0_0034_20261010_8F62E0.ota",
+    "imageType": 1051,
+    "manufacturerCode": 4447,
+    "sha512": "31096fa8449c54546529abeeaa38df236995f4f782567a423d2de8732b1c2624e16c47d6703f949de5aae265ece93ece3a848edd50c28bd9da096e304c37d1fe",
+    "otaHeaderString": "Aqara OTA Image",
+    "modelId": "lumi.models.4447_6212",
+    "releaseNotes": "Fixed known issues"
+  },
+  {
+    "fileName": "20261012100635_OTA_lumi.models.4447_6207_0.0.0_0034_20261010_8F62E0.ota",
+    "fileVersion": 34,
+    "fileSize": 798398,
+    "originalUrl": "https://cdn.aqara.com/cdn/opencloud-product/mainland/product-firmware/prd/lumi.models.4447_6207/20261012100635_OTA_lumi.models.4447_6207_0.0.0_0034_20261010_8F62E0.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Lumi/20261012100635_OTA_lumi.models.4447_6207_0.0.0_0034_20261010_8F62E0.ota",
+    "imageType": 1051,
+    "manufacturerCode": 4447,
+    "sha512": "31096fa8449c54546529abeeaa38df236995f4f782567a423d2de8732b1c2624e16c47d6703f949de5aae265ece93ece3a848edd50c28bd9da096e304c37d1fe",
+    "otaHeaderString": "Aqara OTA Image",
+    "modelId": "lumi.models.4447_6207"
+  },
+  {
+    "fileName": "20261022185149_OTA_lumi.models.4447_6219_0.0.0_0015_20261022_E08797.ota",
+    "fileVersion": 15,
+    "fileSize": 681342,
+    "originalUrl": "https://cdn.aqara.com/cdn/opencloud-product/mainland/product-firmware/prd/lumi.models.4447_6219/20261022185149_OTA_lumi.models.4447_6219_0.0.0_0015_20261022_E08797.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Lumi/20261022185149_OTA_lumi.models.4447_6219_0.0.0_0015_20261022_E08797.ota",
+    "imageType": 1050,
+    "manufacturerCode": 4447,
+    "sha512": "773c4247dc9e68dd39a239187a8b16a570fc7270cf3c3239de579b1392f50e4de985797650eef9029baf98a691658c947a4ab4a27a62294aa8a5c01df948b3bb",
+    "otaHeaderString": "Aqara OTA Image",
+    "modelId": "lumi.models.4447_6219"
+  },
+  {
+    "fileName": "20261022185810_OTA_lumi.models.4447_6218_0.0.0_0015_20261022_989360.ota",
+    "fileVersion": 15,
+    "fileSize": 686350,
+    "originalUrl": "https://cdn.aqara.com/cdn/opencloud-product/mainland/product-firmware/prd/lumi.models.4447_6218/20261022185810_OTA_lumi.models.4447_6218_0.0.0_0015_20261022_989360.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Lumi/20261022185810_OTA_lumi.models.4447_6218_0.0.0_0015_20261022_989360.ota",
+    "imageType": 1049,
+    "manufacturerCode": 4447,
+    "sha512": "231aba1b206f9dcb73170af5aa72ac479f30c853e04a76580311589a61845c21444ed30557e5ebbcd356cd593b637ab4d0e9fdd686abe7c21a54514a9d613129",
+    "otaHeaderString": "Aqara OTA Image",
+    "modelId": "lumi.models.4447_6218"
   }
 ]
