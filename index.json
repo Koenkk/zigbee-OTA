@@ -12027,20 +12027,5 @@
     "sha512": "b298ff9d8913027c42e68321afcb6af26caa015bf570dbb950ce007534c312da2544495084724de905656ef385d714a33f59d25b8571a0f7c22ced36cc455c67",
     "otaHeaderString": "vers:00001007,00001104\n",
     "releaseNotes": "1. Optimized turn-on response speed for faster light activation.\n2. Added the ability to switch to Single Momentary Switch mode by triple-clicking the device button.\n3. Added support for Groups cluster and On with Timed Off command.\n4. Added Manual Calibration mode with external switch and app-based brightness adjustment."
-  },
-  {
-    "fileName": "alurix-lamp-1.0.1.ota",
-    "fileVersion": 65537,
-    "fileSize": 728414,
-    "originalUrl": "https://ota.alurix.io/zigbee/1.0.1/alurix-lamp.ota",
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Alurix/alurix-lamp-1.0.1.ota",
-    "imageType": 4112,
-    "manufacturerCode": 64044,
-    "sha512": "08ab34d2eb24f8670d18589e88e9a7cccc48318d74a5161ab8c63ecae855caf2b1118a8faba3602e194ba801b4a17ad7d33d2908031fdbc69300544c51b543d3",
-    "otaHeaderString": "Alurix-Lamp-01 v1.0.1",
-    "manufacturerName": [
-      "Alurix"
-    ],
-    "modelId": "Alurix-Lamp-01"
   }
 ]
