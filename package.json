@@ -44,7 +44,7 @@
     "license": "GPL-3.0-or-later",
     "description": "",
     "dependencies": {
-        "tar": "^7.5.23"
+        "tar": "^8.0.2"
     },
     "devDependencies": {
         "@actions/core": "^3.0.1",
