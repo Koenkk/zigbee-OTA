@@ -2246,16 +2246,6 @@
     "otaHeaderString": "DR1175r1v02--JN5169--ENCRYPTED00"
   },
   {
-    "fileName": "PMM300Z3_OTA_ENC_V10_ENC.ota",
-    "fileVersion": 10,
-    "fileSize": 225646,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Jennic/PMM300Z3_OTA_ENC_V10_ENC.ota",
-    "imageType": 4108,
-    "manufacturerCode": 4151,
-    "sha512": "2c85462302164a9588c74344ba642a5a436b02b5c9fe43ff85609c6c5b26000c8bf1a5152a031b873d187b5cf23c5fecde77996d64bd419006a1f1b5c15e00e6",
-    "otaHeaderString": "DR1175r1v02--JN5169--ENCRYPTED00"
-  },
-  {
     "fileName": "SmartCurtainModule_Zigbee_PROD_OTA_V53_v1.00.53.ota",
     "fileVersion": 53,
     "fileSize": 171938,
@@ -4377,5 +4367,15 @@
     "sha512": "231aba1b206f9dcb73170af5aa72ac479f30c853e04a76580311589a61845c21444ed30557e5ebbcd356cd593b637ab4d0e9fdd686abe7c21a54514a9d613129",
     "otaHeaderString": "Aqara OTA Image",
     "modelId": "lumi.models.4447_6218"
+  },
+  {
+    "fileName": "PMM300Z3_OTA_ENC_V11_ENC.ota",
+    "fileVersion": 11,
+    "fileSize": 226014,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Jennic/PMM300Z3_OTA_ENC_V11_ENC.ota",
+    "imageType": 4108,
+    "manufacturerCode": 4151,
+    "sha512": "f48d9af7ee06c71f38c4e9316431ffff9ea2624adee46d3cdf2b2dc6f0cff578c02d13c5aa9e50d0449a685a9d2036dd33277e7cf9d22c276038f39c24eac174",
+    "otaHeaderString": "DR1175r1v02--JN5169--ENCRYPTED00"
   }
 ]

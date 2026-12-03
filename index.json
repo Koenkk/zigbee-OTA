@@ -7619,16 +7619,6 @@
     "otaHeaderString": "DR1175r1v02--JN5169--ENCRYPTED00"
   },
   {
-    "fileName": "PMM300Z3_OTA_ENC_V11_ENC.ota",
-    "fileVersion": 11,
-    "fileSize": 226014,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Jennic/PMM300Z3_OTA_ENC_V11_ENC.ota",
-    "imageType": 4108,
-    "manufacturerCode": 4151,
-    "sha512": "f48d9af7ee06c71f38c4e9316431ffff9ea2624adee46d3cdf2b2dc6f0cff578c02d13c5aa9e50d0449a685a9d2036dd33277e7cf9d22c276038f39c24eac174",
-    "otaHeaderString": "DR1175r1v02--JN5169--ENCRYPTED00"
-  },
-  {
     "fileName": "SmartCurtainModule_Zigbee_PROD_OTA_V55_v1.00.55.ota",
     "fileVersion": 55,
     "fileSize": 173522,
@@ -12076,5 +12066,16 @@
     "sha512": "a2113c14bd5ffe67461596b04008fe9c86f776ace8fa79024728494e3faae77d7652568bbc0cea0121040bb65a5b721b14b13688ee76e54769f0483446398349",
     "otaHeaderString": "Aqara OTA Image",
     "modelId": "lumi.models.4447_6213"
+  },
+  {
+    "fileName": "PMM300Z3_OTA_ENC_V13_ENC.ota",
+    "fileVersion": 13,
+    "fileSize": 227342,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Jennic/PMM300Z3_OTA_ENC_V13_ENC.ota",
+    "imageType": 4108,
+    "manufacturerCode": 4151,
+    "sha512": "b6a94a5d1a6bc0e29e9466a2000740911e069955659bffdce419cba4029a115c4ac6b1ff9f4e215532f95c6209d5e581c49092f87b5cbe710432f45fca12d812",
+    "otaHeaderString": "DR1175r1v02--JN5169--ENCRYPTED00",
+    "releaseNotes": "V13.00: fixed reporting configuration not being saved (V11, V12), which stopped reports after a power cycle"
   }
 ]
