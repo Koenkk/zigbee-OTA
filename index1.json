@@ -4377,5 +4377,16 @@
     "manufacturerCode": 4129,
     "sha512": "0b8ee7c8d61dd0d664a715eda55252a165d7dd6669bb3d09748f108f7ef5cf912a343423a4e4015fc86586ec425d7728836ea6dce05f4a49f2ef057874cfe7a0",
     "otaHeaderString": "                                "
+  },
+  {
+    "fileName": "SN-TLSR8258-TP-01-v1.0.5.ota",
+    "fileVersion": 4101,
+    "fileSize": 237248,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Sonoff/SN-TLSR8258-TP-01-v1.0.5.ota",
+    "imageType": 8206,
+    "manufacturerCode": 4742,
+    "sha512": "4244f474055a223e09d9c37256c4735dff020ef3f371112f0d4ac1f5cf976d7b9aeb4f74b60ebd81aca27931ecca0c8b9e5f6b3788938542b0c4d53dcbe5e562",
+    "otaHeaderString": "FIRMWARE",
+    "releaseNotes": "1. General bug fixes and stability improvements."
   }
 ]

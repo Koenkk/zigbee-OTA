@@ -10404,17 +10404,6 @@
     "releaseNotes": "Version: 18.0"
   },
   {
-    "fileName": "SN-TLSR8258-TP-01-v1.0.5.ota",
-    "fileVersion": 4101,
-    "fileSize": 237248,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/SN-TLSR8258-TP-01-v1.0.5.ota",
-    "imageType": 8206,
-    "manufacturerCode": 4742,
-    "sha512": "4244f474055a223e09d9c37256c4735dff020ef3f371112f0d4ac1f5cf976d7b9aeb4f74b60ebd81aca27931ecca0c8b9e5f6b3788938542b0c4d53dcbe5e562",
-    "otaHeaderString": "FIRMWARE",
-    "releaseNotes": "1. General bug fixes and stability improvements."
-  },
-  {
     "fileName": "SN-MG21-ZGMR2-01-v1.1.0-20260826.150520.000_Signature_Encrypted.ota",
     "fileVersion": 4352,
     "fileSize": 283532,
@@ -12077,5 +12066,16 @@
     "manufacturerCode": 4129,
     "sha512": "46b877243acb62c1124bd742a2ca51814804021a81343c6b0cc6782c677a63cc997548a8b4301b43191f379cefe304a34c0da1881dd025995f3faeb0474e7078",
     "otaHeaderString": "                                "
+  },
+  {
+    "fileName": "SN-TLSR8258-TP-01-v1.0.8.ota",
+    "fileVersion": 4104,
+    "fileSize": 244576,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/SN-TLSR8258-TP-01-v1.0.8.ota",
+    "imageType": 8206,
+    "manufacturerCode": 4742,
+    "sha512": "93afd942b644d5f05b5094ac0b1da59c1d832cc72d139176e866f8429cefdd918ad9f8625353bcc76344856dd1ce15e311cf15e7f2e4ca38f7a1aa2adf785cbb",
+    "otaHeaderString": "FIRMWARE",
+    "releaseNotes": "New Features and Improvements:\n1. Changed the reporting threshold for room temperature changes to 0.1 °C.\n2. Added the option to display either the room temperature or the set temperature. Double-press the centre button on the thermostat or change the display setting on a supported platform.\n3. Added an occupancy entity in Home Assistant that shows whether the thermostat's built-in radar detects someone.\n4. Added anti-sticking protection for hydronic underfloor heating valves controlled by the thermostat.\n5. Added Holiday Mode. The thermostat applies your holiday heating settings during the scheduled period and resumes normal heating control afterwards.\n\nBug Fixes:\n1. Fixed an issue that could cause sudden jumps in temperature readings from the external NTC sensor."
   }
 ]
