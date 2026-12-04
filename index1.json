@@ -1998,17 +1998,6 @@
     "originalUrl": "https://otau.meethue.com/storage/ZGB_100B_0103/e14480ff-2661-4abb-8dfd-275b77d876c2/LivingColors-Hue-Target_0012.sbl-ota"
   },
   {
-    "fileName": "zbm5-120-zr_v1.0.4.ota",
-    "fileVersion": 4100,
-    "fileSize": 294932,
-    "originalUrl": "https://zigbee-ota.sonoff.tech/releases/zbm5-120-zr_v1.0.4.ota",
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Sonoff/zbm5-120-zr_v1.0.4.ota",
-    "imageType": 10,
-    "manufacturerCode": 4742,
-    "sha512": "6825c846d11ba0c2a3f0819ced538f929ecbad0d9a182113d3de5f083c2435af657e8e9b5eb01318938e7914c07fa14c7cac462c87f068dd30e999712e9bd33b",
-    "otaHeaderString": "ota-file-test"
-  },
-  {
     "fileName": "6565-0391-10203001-tuya_thermostat_zrd.zigbee",
     "fileVersion": 270544897,
     "fileSize": 259570,
@@ -4388,5 +4377,27 @@
     "sha512": "4244f474055a223e09d9c37256c4735dff020ef3f371112f0d4ac1f5cf976d7b9aeb4f74b60ebd81aca27931ecca0c8b9e5f6b3788938542b0c4d53dcbe5e562",
     "otaHeaderString": "FIRMWARE",
     "releaseNotes": "1. General bug fixes and stability improvements."
+  },
+  {
+    "fileName": "zbm5-120-zed_v1.0.4.ota",
+    "fileVersion": 4100,
+    "fileSize": 273908,
+    "originalUrl": "https://zigbee-ota.sonoff.tech/releases/zbm5-120-zed_v1.0.4.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Sonoff/zbm5-120-zed_v1.0.4.ota",
+    "imageType": 9,
+    "manufacturerCode": 4742,
+    "sha512": "a380068b7f4436d2930d37e6ddf63dddca1dd33dc9f5b6f05be36191c94b3c142735219985c26d1d3521a2216d9b95da44123ab0cab01ea1d77ec55e997de167",
+    "otaHeaderString": "ota-file-test"
+  },
+  {
+    "fileName": "zbm5-120-zr_v1.0.6.ota",
+    "fileVersion": 4102,
+    "fileSize": 295168,
+    "originalUrl": "https://zigbee-ota.sonoff.tech/releases/zbm5-120-zr_v1.0.6.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Sonoff/zbm5-120-zr_v1.0.6.ota",
+    "imageType": 10,
+    "manufacturerCode": 4742,
+    "sha512": "a40601e64cdb0088ae8992ef396a3474e2f9cc5a8e5a9e992110401c1b36440fc272f8c2d7c8a2ba84d94de61f8065456274e465a9066e800bcc798c1049d4cd",
+    "otaHeaderString": "ota-file-test"
   }
 ]

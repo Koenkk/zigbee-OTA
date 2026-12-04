@@ -7121,17 +7121,6 @@
     "otaHeaderString": "ota-file-test"
   },
   {
-    "fileName": "zbm5-120-zed_v1.0.4.ota",
-    "fileVersion": 4100,
-    "fileSize": 273908,
-    "originalUrl": "https://zigbee-ota.sonoff.tech/releases/zbm5-120-zed_v1.0.4.ota",
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/zbm5-120-zed_v1.0.4.ota",
-    "imageType": 9,
-    "manufacturerCode": 4742,
-    "sha512": "a380068b7f4436d2930d37e6ddf63dddca1dd33dc9f5b6f05be36191c94b3c142735219985c26d1d3521a2216d9b95da44123ab0cab01ea1d77ec55e997de167",
-    "otaHeaderString": "ota-file-test"
-  },
-  {
     "fileName": "snzb-06p_v1.0.5.ota",
     "fileVersion": 4101,
     "fileSize": 258206,
@@ -7151,17 +7140,6 @@
     "imageType": 7,
     "manufacturerCode": 4742,
     "sha512": "dd1d67ba721740c3eec4da80a2396c6fa09b981bcf2ed9fc712790e45ec9fb392d58d33e36a1bc19899a77a3421a206c1c9c2f7512ed3c8c571e1344f7d996d8",
-    "otaHeaderString": "ota-file-test"
-  },
-  {
-    "fileName": "zbm5-120-zr_v1.0.6.ota",
-    "fileVersion": 4102,
-    "fileSize": 295168,
-    "originalUrl": "https://zigbee-ota.sonoff.tech/releases/zbm5-120-zr_v1.0.6.ota",
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/zbm5-120-zr_v1.0.6.ota",
-    "imageType": 10,
-    "manufacturerCode": 4742,
-    "sha512": "a40601e64cdb0088ae8992ef396a3474e2f9cc5a8e5a9e992110401c1b36440fc272f8c2d7c8a2ba84d94de61f8065456274e465a9066e800bcc798c1049d4cd",
     "otaHeaderString": "ota-file-test"
   },
   {
@@ -12077,5 +12055,27 @@
     "sha512": "93afd942b644d5f05b5094ac0b1da59c1d832cc72d139176e866f8429cefdd918ad9f8625353bcc76344856dd1ce15e311cf15e7f2e4ca38f7a1aa2adf785cbb",
     "otaHeaderString": "FIRMWARE",
     "releaseNotes": "New Features and Improvements:\n1. Changed the reporting threshold for room temperature changes to 0.1 °C.\n2. Added the option to display either the room temperature or the set temperature. Double-press the centre button on the thermostat or change the display setting on a supported platform.\n3. Added an occupancy entity in Home Assistant that shows whether the thermostat's built-in radar detects someone.\n4. Added anti-sticking protection for hydronic underfloor heating valves controlled by the thermostat.\n5. Added Holiday Mode. The thermostat applies your holiday heating settings during the scheduled period and resumes normal heating control afterwards.\n\nBug Fixes:\n1. Fixed an issue that could cause sudden jumps in temperature readings from the external NTC sensor."
+  },
+  {
+    "fileName": "zbm5-120-zed_v1.1.0.ota",
+    "fileVersion": 4352,
+    "fileSize": 276394,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/zbm5-120-zed_v1.1.0.ota",
+    "imageType": 9,
+    "manufacturerCode": 4742,
+    "sha512": "4a77bb727d3d9d61e55f9883330c93923fb00359285da2e72d63210b0d7257592d0de3fb34ca0ec4012eb47e242f4eae81d1d78fb3dce14eb221401dd31bd457",
+    "otaHeaderString": "ota-file-test",
+    "releaseNotes": "New Features and Improvements:\n1. Added Relay Detachment, supporting single-click, double-click, and long-press events.\n2. Added a Quick Single Click option for faster response.\n3. Improved device performance."
+  },
+  {
+    "fileName": "zbm5-120-zr_v1.1.0.ota",
+    "fileVersion": 4352,
+    "fileSize": 297404,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/zbm5-120-zr_v1.1.0.ota",
+    "imageType": 10,
+    "manufacturerCode": 4742,
+    "sha512": "c6b2a674b25851c9fa19794902acdd0b4511990f7c01cf3373ebcba1e9e338bc5d351fda9684a5b3d147dbee70006446ce2c3b44f89ff98ce744dadea684deed",
+    "otaHeaderString": "ota-file-test",
+    "releaseNotes": "New Features and Improvements:\n1. Added Relay Detachment, supporting single-click, double-click, and long-press events.\n2. Added a Quick Single Click option for faster response.\n3. Improved device performance."
   }
 ]
