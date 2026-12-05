@@ -9697,17 +9697,6 @@
     "otaHeaderString": "4512735"
   },
   {
-    "fileName": "SN-TLSR8656-BASICZB1GSP-01-v1.3.3.ota",
-    "fileVersion": 4867,
-    "fileSize": 177616,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/SN-TLSR8656-BASICZB1GSP-01-v1.3.3.ota",
-    "imageType": 73,
-    "manufacturerCode": 4742,
-    "sha512": "e876eb49659649e45af931fcd747eb2ee2f257593fe8e58b36fdb4e6ff7b90791632b6b3d1fdbdc18b2b44406a48a324e3251285a59d7c2c29c25adbfa54a3ec",
-    "otaHeaderString": "Telink OTA Sample Usage",
-    "releaseNotes": "1.Expanded energy data storage to retain up to 6 months of hourly data, 12 months of daily data, and 12 months of monthly data.\n2.Added exported energy monitoring.\n3.Added the ability to delete historical energy data.\n4.Optimized energy data storage for improved reliability."
-  },
-  {
     "fileName": "bl702_plug_gen3_usa_1.00.63.ota",
     "fileVersion": 63,
     "fileSize": 285854,
@@ -12077,5 +12066,16 @@
     "sha512": "c6b2a674b25851c9fa19794902acdd0b4511990f7c01cf3373ebcba1e9e338bc5d351fda9684a5b3d147dbee70006446ce2c3b44f89ff98ce744dadea684deed",
     "otaHeaderString": "ota-file-test",
     "releaseNotes": "New Features and Improvements:\n1. Added Relay Detachment, supporting single-click, double-click, and long-press events.\n2. Added a Quick Single Click option for faster response.\n3. Improved device performance."
+  },
+  {
+    "fileName": "SN-TLSR8656-BASICZB1GSP-01-v1.3.4.ota",
+    "fileVersion": 4868,
+    "fileSize": 179168,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/SN-TLSR8656-BASICZB1GSP-01-v1.3.4.ota",
+    "imageType": 73,
+    "manufacturerCode": 4742,
+    "sha512": "b7ab460cbf99a22ce09e5c1cac6adf5f065d632362ef094eb82acafc1930ad8dc311c5adce81bc025ff9f149569aaccb737d7d07b088d1f1649b3df199046fcc",
+    "otaHeaderString": "Telink OTA Sample Usage",
+    "releaseNotes": "Improvements and Bug Fixes:\n1. Improved power monitoring data reporting."
   }
 ]
