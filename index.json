@@ -10371,17 +10371,6 @@
     "releaseNotes": "Version: 18.0"
   },
   {
-    "fileName": "SN-MG21-ZGMR2-01-v1.1.0-20260826.150520.000_Signature_Encrypted.ota",
-    "fileVersion": 4352,
-    "fileSize": 283532,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/SN-MG21-ZGMR2-01-v1.1.0-20260826.150520.000_Signature_Encrypted.ota",
-    "imageType": 8,
-    "manufacturerCode": 4742,
-    "sha512": "edb8a973aa0d4630167643216856e507e620cc673e9a36b34e268f25d32cf62d3fff370a4caac7b2071111ce0afd2f395ec6ba6c01321ce997ba89a26afbd376",
-    "otaHeaderString": "ota-file-test",
-    "releaseNotes": "1. Added support for double-click and long-press event reporting in Pulse Switch mode.\n2. Added support for the Zigbee Scenes cluster and the Zigbee On with Timed Off command.\n3. Updated the External Switch pairing mode entry conditions and trigger methods.\n4. Fixed known issues and improved overall system stability."
-  },
-  {
     "fileName": "SN-TLSR8656-02B-01-v1.0.7.ota",
     "fileVersion": 4103,
     "fileSize": 107344,
@@ -12144,5 +12133,16 @@
       "Hobeian"
     ],
     "modelId": "ZG-204Z-z"
+  },
+  {
+    "fileName": "SN-MG21-ZGMR2-01-v1.1.1.ota",
+    "fileVersion": 4353,
+    "fileSize": 283112,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/SN-MG21-ZGMR2-01-v1.1.1.ota",
+    "imageType": 8,
+    "manufacturerCode": 4742,
+    "sha512": "aa0a06c64943d81dcb3f4b6a164614038461a7b46ff80e6cad78ae81909aa20446726f34fb7915e1ef2c5c0d7c4df65c3985e89e9576ffe484938abb515c1c4a",
+    "otaHeaderString": "ota-file-test",
+    "releaseNotes": "Improvements:\n1. Optimized External Switch Event Handling in Relay Detach + Follow Mode:\n- Gateway: The device now reports \"ON\" and \"OFF\" events to the gateway when the external switch is closed and opened, respectively. This supports momentary switches by distinguishing between press and release actions, enabling more responsive gateway automations.\n- Binding: The device now sends a \"Toggle command\" directly to the bound target device as soon as the external switch is pressed, improving control responsiveness.\n2. Optimized Event Queue: Improved event transmission speed for faster response."
   }
 ]
