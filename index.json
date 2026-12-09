@@ -12077,5 +12077,16 @@
     "sha512": "b7ab460cbf99a22ce09e5c1cac6adf5f065d632362ef094eb82acafc1930ad8dc311c5adce81bc025ff9f149569aaccb737d7d07b088d1f1649b3df199046fcc",
     "otaHeaderString": "Telink OTA Sample Usage",
     "releaseNotes": "Improvements and Bug Fixes:\n1. Improved power monitoring data reporting."
+  },
+  {
+    "fileName": "mini-zb2gsl_v1.0.7.ota",
+    "fileVersion": 4103,
+    "fileSize": 297352,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/mini-zb2gsl_v1.0.7.ota",
+    "imageType": 67,
+    "manufacturerCode": 4742,
+    "sha512": "bc8d574b340fbfde85f09f8ca9e64f4be8fa2518f2efd8fc2af939a95520222e084dc8ed850d293007ccbc37ce98bcaaf85dcac9db0343c3c20df3dd9efcb0ec",
+    "otaHeaderString": "ota-file-test",
+    "releaseNotes": "New Features:\n1. Added support for the Zigbee \"On with Timed Off\" command.\n2. Added support for double-click and long-press event reporting in Pulse Switch mode when Relay Detach mode is enabled.\n3. Added support for reporting \"External Switch ON\" and \"External Switch OFF\" events in Relay Detach + Follow mode, distinguishing between switch activation and release. This also supports momentary switches, enabling faster button response.\n4. Added support for Zigbee Binding to control other devices when Relay Detach mode is enabled.\n\nImprovements:\n1. Optimized simultaneous operation of both channels.\n2. Fixed an issue where external switch actions could be missed after 25 days of operation.\n3. Improved Zigbee network connection and overall device stability.\n4. Unified the external switch trigger method for Zigbee network rejoining. After the device has been offline for more than 2 minutes, rejoining can be triggered via the external switch:\n- Pulse mode: Press and hold for 10 seconds.\n- Edge mode: Toggle the switch 6 times."
   }
 ]
