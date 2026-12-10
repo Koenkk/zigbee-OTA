@@ -7521,17 +7521,6 @@
     "releaseNotes": "1. Improve low-level dimming smoothness\r\n2. Add 500ms transition time to make the switch from RGB to CCT smoother\r\n3. Keep Lum level synced during rapid on off control\r\n4. Replace 90s sensor mute with new occupancy control\r\n5. Sync platform code changes"
   },
   {
-    "fileName": "VZM31-SN_3.04.ota",
-    "fileVersion": 16909060,
-    "fileSize": 319866,
-    "originalUrl": "https://files.inovelli.com/firmware/VZM31-SN/Production/3.04/VZM31-SN_3.04.ota",
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Inovelli/VZM31-SN_3.04.ota",
-    "imageType": 257,
-    "manufacturerCode": 4655,
-    "sha512": "95aac7aacb41c9437c9b372bade31c7a1201180c21083cd0ef588ecb9be9208d4d97593528f6ebbe1039d850ee6702eb3f1835488363b30b1a694ac19bf92ae2",
-    "otaHeaderString": "EBL VM_SWITCH"
-  },
-  {
     "fileName": "MCU_SELECT_TW_RGB-0x1189-0x00F7-0x013E8000-MF_DIS-DOWM_DIS-20251222101431-3224010153640-lzma-encrypted.ota",
     "fileVersion": 20873216,
     "fileSize": 356682,
@@ -12144,5 +12133,16 @@
     "sha512": "aa0a06c64943d81dcb3f4b6a164614038461a7b46ff80e6cad78ae81909aa20446726f34fb7915e1ef2c5c0d7c4df65c3985e89e9576ffe484938abb515c1c4a",
     "otaHeaderString": "ota-file-test",
     "releaseNotes": "Improvements:\n1. Optimized External Switch Event Handling in Relay Detach + Follow Mode:\n- Gateway: The device now reports \"ON\" and \"OFF\" events to the gateway when the external switch is closed and opened, respectively. This supports momentary switches by distinguishing between press and release actions, enabling more responsive gateway automations.\n- Binding: The device now sends a \"Toggle command\" directly to the bound target device as soon as the external switch is pressed, improving control responsiveness.\n2. Optimized Event Queue: Improved event transmission speed for faster response."
+  },
+  {
+    "fileName": "VZM31-SN_3.07.ota",
+    "fileVersion": 16909063,
+    "fileSize": 322574,
+    "originalUrl": "https://files.inovelli.com/firmware/VZM31-SN/Production/3.07/VZM31-SN_3.07.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Inovelli/VZM31-SN_3.07.ota",
+    "imageType": 257,
+    "manufacturerCode": 4655,
+    "sha512": "a703bfa8f78e91d53f1f7962e9373e22da700b6089e7ca9dc83d1b9ecfc5863e474f9b08f2c3d02edda1c332353426e2b04a26303150dd44de92e256a3db499e",
+    "otaHeaderString": "EBL VM_SWITCH"
   }
 ]
