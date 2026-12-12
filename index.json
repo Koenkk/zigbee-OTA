@@ -12133,5 +12133,21 @@
     "manufacturerCode": 4655,
     "sha512": "a703bfa8f78e91d53f1f7962e9373e22da700b6089e7ca9dc83d1b9ecfc5863e474f9b08f2c3d02edda1c332353426e2b04a26303150dd44de92e256a3db499e",
     "otaHeaderString": "EBL VM_SWITCH"
+  },
+  {
+    "fileName": "4231-0301-10303001-eMotionAir_1.3.0_8258.zigbee",
+    "fileVersion": 271593473,
+    "fileSize": 230370,
+    "originalUrl": "https://raw.githubusercontent.com/linknlink/aiolinknlink/v0.19.13/custom_components/linknlink/zigpy_ota/4231-0301-10303001-eMotionAir_1.3.0_8258.zigbee",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/LinknLink/4231-0301-10303001-eMotionAir_1.3.0_8258.zigbee",
+    "imageType": 769,
+    "manufacturerCode": 16945,
+    "sha512": "c434e5b6eb289e79b7afe5494eb5f9afe00df707fc525ff0331fbd191f9cade98412484269423cb7f378640362a1a7b2eccb49cb2b7997f535a6462a37aee986",
+    "otaHeaderString": "Telink OTA Sample Usage",
+    "manufacturerName": [
+      "LinknLink"
+    ],
+    "modelId": "eMotion Air",
+    "releaseNotes": "Fix OTA sleep/upgrade handling and update LinknLink eMotion Air to v1.3.0 (0x10303001)."
   }
 ]
