@@ -12149,5 +12149,15 @@
     ],
     "modelId": "eMotion Air",
     "releaseNotes": "Fix OTA sleep/upgrade handling and update LinknLink eMotion Air to v1.3.0 (0x10303001)."
+  },
+  {
+    "fileName": "NamronAS_4512785_1.13_FW19.ota",
+    "fileVersion": 19,
+    "fileSize": 417950,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Namron/NamronAS_4512785_1.13_FW19.ota",
+    "imageType": 730,
+    "manufacturerCode": 4714,
+    "sha512": "aa77dd86bd85fa93c6d29893b3ef780073ab55b981a10445a7a1a50d888f5116b5001e6cb3775e789429ae226c067e6a72c9571ce0e67086fded1dd9ee4215c3",
+    "otaHeaderString": "EBL S730_ZG_Meter"
   }
 ]
