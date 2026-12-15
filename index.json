@@ -12159,5 +12159,20 @@
     "manufacturerCode": 4714,
     "sha512": "aa77dd86bd85fa93c6d29893b3ef780073ab55b981a10445a7a1a50d888f5116b5001e6cb3775e789429ae226c067e6a72c9571ce0e67086fded1dd9ee4215c3",
     "otaHeaderString": "EBL S730_ZG_Meter"
+  },
+  {
+    "fileName": "oem_tl8258_zg_breaker_OTA_2.0.2.bin",
+    "fileVersion": 130,
+    "fileSize": 315986,
+    "originalUrl": "https://images.tuyaeu.com/smart/firmware/upgrade/20250221/1740116152-oem_tl8258_zg_breaker_OTA_2.0.2.bin",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Tuya/oem_tl8258_zg_breaker_OTA_2.0.2.bin",
+    "imageType": 54179,
+    "manufacturerCode": 4417,
+    "sha512": "873a7a03a4b5bfc7a0696e0368841c3e2252834a38324902642cc1829ab2d8676005273d05a7c6359fbad7f1eb4aa43fddad24808dbbd9c270aed891ccddd5b1",
+    "otaHeaderString": "Telink OTA Sample Usage",
+    "manufacturerName": [
+      "_TZ3000_hopb2kjm"
+    ],
+    "releaseNotes": "\"Fix tech bug.\" -> Should prevent the relay from randomly switching on and off by itself"
   }
 ]
