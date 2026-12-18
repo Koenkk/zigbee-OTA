@@ -44,14 +44,14 @@
     "license": "GPL-3.0-or-later",
     "description": "",
     "dependencies": {
-        "tar": "^8.1.5"
+        "tar": "^8.1.8"
     },
     "devDependencies": {
         "@actions/core": "^3.0.1",
         "@actions/github": "^9.1.1",
-        "@biomejs/biome": "^2.6.10",
+        "@biomejs/biome": "^2.6.11",
         "@octokit/rest": "^22.0.1",
-        "@types/node": "^26.6.11",
+        "@types/node": "^26.6.12",
         "@vitest/coverage-v8": "^4.1.11",
         "typescript": "^7.0.2",
         "vitest": "^4.1.11"
