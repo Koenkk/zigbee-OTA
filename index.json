@@ -8261,16 +8261,6 @@
     ]
   },
   {
-    "fileName": "bl702_dual_plug_1.00.52.ota",
-    "fileVersion": 52,
-    "fileSize": 287614,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/bl702_dual_plug_1.00.52.ota",
-    "imageType": 54197,
-    "manufacturerCode": 5127,
-    "sha512": "de2bc2ad5a9a8e275e188c17277518178d4ba2a8ebc600eb4373adbd050cf739721adb9b98ad017119f0da1054dd2e9a6c8345d029e5abbd74c027d326dbe9b1",
-    "otaHeaderString": "temp_humi_sensor"
-  },
-  {
     "fileName": "bl702_wall_plug_1.00.52.ota",
     "fileVersion": 52,
     "fileSize": 287558,
@@ -12174,5 +12164,15 @@
       "_TZ3000_hopb2kjm"
     ],
     "releaseNotes": "\"Fix tech bug.\" -> Should prevent the relay from randomly switching on and off by itself"
+  },
+  {
+    "fileName": "bl702_Dual_plug_1.00.60.ota",
+    "fileVersion": 60,
+    "fileSize": 290458,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/bl702_Dual_plug_1.00.60.ota",
+    "imageType": 54197,
+    "manufacturerCode": 5127,
+    "sha512": "d30c2f72e9788fe798ccd035c5c942d68d1e1399f2bbd51d2faad995e7a3384289db80132540fa7d1d090632e1512698f09c102b56bb1e7c0efd9fd1c3f9d2c7",
+    "otaHeaderString": "thirdreality"
   }
 ]

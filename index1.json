@@ -2632,16 +2632,6 @@
     ]
   },
   {
-    "fileName": "bl702_Dual_plug_1.00.42.ota",
-    "fileVersion": 42,
-    "fileSize": 286614,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/ThirdReality/bl702_Dual_plug_1.00.42.ota",
-    "imageType": 54197,
-    "manufacturerCode": 5127,
-    "sha512": "c3e88377ac23f9eb87b316fd7c94bb07e20762421c638e1804c14f91b3f416c1da83a78e50d3d7b66b0bd0e606c01ad8527d94ffa680afbda104be0eadb6ef03",
-    "otaHeaderString": "temp_humi_sensor"
-  },
-  {
     "fileName": "Smart_Air_Quality_Sensor_OTA_v16_v1.00.16.ota",
     "fileVersion": 16,
     "fileSize": 243102,
@@ -4513,5 +4503,15 @@
     "manufacturerCode": 4655,
     "sha512": "95aac7aacb41c9437c9b372bade31c7a1201180c21083cd0ef588ecb9be9208d4d97593528f6ebbe1039d850ee6702eb3f1835488363b30b1a694ac19bf92ae2",
     "otaHeaderString": "EBL VM_SWITCH"
+  },
+  {
+    "fileName": "bl702_dual_plug_1.00.52.ota",
+    "fileVersion": 52,
+    "fileSize": 287614,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/ThirdReality/bl702_dual_plug_1.00.52.ota",
+    "imageType": 54197,
+    "manufacturerCode": 5127,
+    "sha512": "de2bc2ad5a9a8e275e188c17277518178d4ba2a8ebc600eb4373adbd050cf739721adb9b98ad017119f0da1054dd2e9a6c8345d029e5abbd74c027d326dbe9b1",
+    "otaHeaderString": "temp_humi_sensor"
   }
 ]
