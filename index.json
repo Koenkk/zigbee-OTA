@@ -5034,19 +5034,6 @@
     "hardwareVersionMin": 0
   },
   {
-    "fileName": "ZigUSB_C6.ota",
-    "fileVersion": 407,
-    "fileSize": 416645,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/xyzroe/ZigUSB_C6.ota",
-    "imageType": 4113,
-    "manufacturerCode": 13379,
-    "sha512": "ec392dc3cde87ac2a6f39d848f38094f7a8a3a2df4818772ec866fdf9af03bcff3d0ec1985a00874a8b9599aaedc89bc7c26ac4c2b5732dcd7d40f6fff8a3a80",
-    "otaHeaderString": "",
-    "originalUrl": "https://github.com/xyzroe/ZigUSB_C6/releases/download/407/ZigUSB_C6.ota",
-    "modelId": "ZigUSB_C6",
-    "releaseNotes": "https://github.com/xyzroe/ZigUSB_C6/releases/tag/407"
-  },
-  {
     "fileName": "Vibrate_Sensor_PROD_OTA_V55_v1.00.55.ota",
     "fileVersion": 55,
     "fileSize": 132610,
@@ -9191,18 +9178,6 @@
     "releaseNotes": "Version: 35.0"
   },
   {
-    "fileName": "100B-012D-01001200-MSD-SiMG301.zigbee",
-    "fileVersion": 16781824,
-    "fileSize": 1170352,
-    "originalUrl": "https://firmware.meethue.com/storage/100b-12d/16781824/ec7d069c-0ee5-455e-8f4e-6ad01c9be275/100B-012D-01001200-MSD-SiMG301.zigbee",
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Hue/100B-012D-01001200-MSD-SiMG301.zigbee",
-    "imageType": 301,
-    "manufacturerCode": 4107,
-    "sha512": "38eedfe882c24cd3b5ea854c947f8e7bf82a474feb18ef83f9ed41d563f0e8c50e634335edd2fc5f55e5b451d20f3476d4793e7091a9d52627a4c058b04fe243",
-    "otaHeaderString": "",
-    "releaseNotes": "Version: 18.0"
-  },
-  {
     "fileName": "SN-TLSR8656-02DR2-01-v1.0.5.ota",
     "fileVersion": 4101,
     "fileSize": 212400,
@@ -11192,18 +11167,6 @@
     "minFileVersion": 16786434
   },
   {
-    "fileName": "100B-0123-01001000-PixelLumXL-EFR32MG21.zigbee",
-    "fileVersion": 16781312,
-    "fileSize": 434968,
-    "originalUrl": "https://firmware.meethue.com/storage/100b-123/16781312/32b97341-3707-4880-8aef-3657bf26e51c/100B-0123-01001000-PixelLumXL-EFR32MG21.zigbee",
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Hue/100B-0123-01001000-PixelLumXL-EFR32MG21.zigbee",
-    "imageType": 291,
-    "manufacturerCode": 4107,
-    "sha512": "755643a0d12ab20869941ed2e12016d1c1e019409424c94f509a75761b78088e83e72c43ea20edc4f50673ab950a79116f53520038e3aca857de51f1b13d3a1e",
-    "otaHeaderString": "",
-    "releaseNotes": "Version: 16.0"
-  },
-  {
     "fileName": "100B-0127-01001100-MSD-EFR32MG21.zigbee",
     "fileVersion": 16781568,
     "fileSize": 509148,
@@ -12174,5 +12137,42 @@
     "manufacturerCode": 5127,
     "sha512": "3d0e62a52e48e6dd6eabe2399fb2b16df99244051e033d94dc04aefb6536ef3b2c856e811e148ca85dc96562059b3c17ad6f96f3ac0d2d4517126e032c2b2e83",
     "otaHeaderString": "thirdreality"
+  },
+  {
+    "fileName": "100B-0123-01001202-PixelLumXL-EFR32MG21.zigbee",
+    "fileVersion": 16781826,
+    "fileSize": 437320,
+    "originalUrl": "https://firmware.meethue.com/storage/100b-123/16781826/fb1a68dc-c517-41c5-aef4-bf78b01e0450/100B-0123-01001202-PixelLumXL-EFR32MG21.zigbee",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Hue/100B-0123-01001202-PixelLumXL-EFR32MG21.zigbee",
+    "imageType": 291,
+    "manufacturerCode": 4107,
+    "sha512": "d5c00fb56d07109f98aaf9f2b75be011ea89f198801d2fd0b3228f3a98b884c6c0bf184671204a8c149697edab868ce4632a7382a0c55a2ccd4622a52ed620a5",
+    "otaHeaderString": "",
+    "releaseNotes": "Version: 18.2"
+  },
+  {
+    "fileName": "100B-012D-0100160A-MSD-SiMG301.zigbee",
+    "fileVersion": 16782858,
+    "fileSize": 1239384,
+    "originalUrl": "https://firmware.meethue.com/storage/100b-12d/16782858/ee49921b-9cec-430c-a69d-a88a6511520e/100B-012D-0100160A-MSD-SiMG301.zigbee",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Hue/100B-012D-0100160A-MSD-SiMG301.zigbee",
+    "imageType": 301,
+    "manufacturerCode": 4107,
+    "sha512": "1f3280becb0b9f2fb9bf01c62aae4620a8c4c094ff06ad9eabb40760ce6ebaf5770011599dfda2a745606c7c5e9769b4d935112061747fc73ebc05fdfa9a3425",
+    "otaHeaderString": "",
+    "releaseNotes": "Version: 22.10"
+  },
+  {
+    "fileName": "ZigUSB_C6.ota",
+    "fileVersion": 20517,
+    "fileSize": 434776,
+    "originalUrl": "https://github.com/xyzroe/ZigUSB_C6/releases/download/20517/ZigUSB_C6.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/xyzroe/ZigUSB_C6.ota",
+    "imageType": 4113,
+    "manufacturerCode": 13379,
+    "sha512": "2c9fd3e8efec3689004069df767cb840795fa3d6b9b5692e09e0a4beed3ec0cb12e0fe421b523aacfacb299a9fceb058f1132f6e5d56e7cded652a90082bd070",
+    "otaHeaderString": "",
+    "releaseNotes": "https://github.com/xyzroe/ZigUSB_C6/releases/tag/20517",
+    "modelId": "ZigUSB_C6"
   }
 ]
