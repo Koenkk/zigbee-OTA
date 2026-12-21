@@ -2222,16 +2222,6 @@
     "otaHeaderString": ""
   },
   {
-    "fileName": "t_h_sensor_Lite_v2_OTA_V13_v1.00.13.ota",
-    "fileVersion": 13,
-    "fileSize": 251062,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/ThirdReality/t_h_sensor_Lite_v2_OTA_V13_v1.00.13.ota",
-    "imageType": 54209,
-    "manufacturerCode": 5127,
-    "sha512": "989f3d15ff28962a17e9eb46fff73b770ecb9d8f7680f70ae661c4013762fa23c19707572dd413b307b8d7333268c0a57f76bc32cd0541b6ede70696a6fb2c96",
-    "otaHeaderString": "temp_humi_sensor"
-  },
-  {
     "fileName": "Soil_Moisture_Sensor_PROD_OTA_V46_v1.00.46.ota",
     "fileVersion": 46,
     "fileSize": 141922,
@@ -4523,5 +4513,15 @@
     ],
     "modelId": "FRZ1",
     "releaseNotes": "FreezBee v0.1.7 : améliorations mineures de compatibilité"
+  },
+  {
+    "fileName": "t_h_sensor_Lite_v2_OTA_V15_v1.00.15.ota",
+    "fileVersion": 15,
+    "fileSize": 250418,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/ThirdReality/t_h_sensor_Lite_v2_OTA_V15_v1.00.15.ota",
+    "imageType": 54209,
+    "manufacturerCode": 5127,
+    "sha512": "49853bd00a77b27775b83ad7a121dd80187488b1c548f2eb922af74265950ccea7e777d4e21502923f06f9ea38a673fcdaca7d593342e9b87c53ca8abde0b447",
+    "otaHeaderString": "temp_humi_sensor"
   }
 ]

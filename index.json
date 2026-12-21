@@ -7583,16 +7583,6 @@
     "otaHeaderString": ""
   },
   {
-    "fileName": "t_h_sensor_Lite_v2_OTA_V15_v1.00.15.ota",
-    "fileVersion": 15,
-    "fileSize": 250418,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/t_h_sensor_Lite_v2_OTA_V15_v1.00.15.ota",
-    "imageType": 54209,
-    "manufacturerCode": 5127,
-    "sha512": "49853bd00a77b27775b83ad7a121dd80187488b1c548f2eb922af74265950ccea7e777d4e21502923f06f9ea38a673fcdaca7d593342e9b87c53ca8abde0b447",
-    "otaHeaderString": "temp_humi_sensor"
-  },
-  {
     "fileName": "Soil_Moisture_Sensor_PROD_OTA_V51_v1.00.51.ota",
     "fileVersion": 51,
     "fileSize": 144258,
@@ -12194,5 +12184,15 @@
     ],
     "modelId": "FRZ1",
     "releaseNotes": "FreezBee v0.1.9 : compatibilité avec les pompes à chaleur Frisquet Visio, meilleure gestion de la communication avec la chaudière sur réseau encombré, mises à jour 4× plus rapides"
+  },
+  {
+    "fileName": "T_H_Sensor_Gen2_OTA_17_1.00.17.ota",
+    "fileVersion": 17,
+    "fileSize": 276070,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/T_H_Sensor_Gen2_OTA_17_1.00.17.ota",
+    "imageType": 54209,
+    "manufacturerCode": 5127,
+    "sha512": "6a224ec01d3c1d5bcb5824e0e0daec8be3dfe9d48e09ead51cccdd4f7d5b4905f519fc6307d5060dad3b77b55345631c8eb698a9fe6a90d14f3304851eaf961b",
+    "otaHeaderString": "thirdreality"
   }
 ]
