@@ -10481,21 +10481,6 @@
     "otaHeaderString": ""
   },
   {
-    "fileName": "freezbee-v0.1.7.ota",
-    "fileVersion": 263,
-    "fileSize": 249734,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Netica/freezbee-v0.1.7.ota",
-    "imageType": 0,
-    "manufacturerCode": 65535,
-    "sha512": "ef5c0741369b47c721447d33f4022da97cb4b108f2068fbc75fb41159cc76691c83c672c7c2ed3a1e933de8a202b75cbbbc7bb2880f5baf3ef1c0cfb0bab75f2",
-    "otaHeaderString": "FRZ1",
-    "manufacturerName": [
-      "Netica"
-    ],
-    "modelId": "FRZ1",
-    "releaseNotes": "FreezBee v0.1.7 : améliorations mineures de compatibilité"
-  },
-  {
     "fileName": "ok-ac-h-aux-1-zb-s-a_hw1.x_f768_fw26.10.01_ota22.ota",
     "fileVersion": 22,
     "fileSize": 279070,
@@ -12194,5 +12179,20 @@
     "manufacturerCode": 5127,
     "sha512": "f2231de8204713fc16a6e842c56cb31d2c4d4b3ad1f886c4ec3e1ff6d4439aad6bca1968cdccd68cc2d467511c8b025b8c43dd40d4add1ed300271909ef30ea3",
     "otaHeaderString": "thirdreality"
+  },
+  {
+    "fileName": "freezbee-v0.1.9.ota",
+    "fileVersion": 265,
+    "fileSize": 250154,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Netica/freezbee-v0.1.9.ota",
+    "imageType": 0,
+    "manufacturerCode": 65535,
+    "sha512": "28db121e906f7603ecf5329c9052684d8bd8d27442b036ca209225376cb7b4cbaa5f7c9611224992a9a9721db30a818eefa9ffc6de338cb77b1a274c8407c1da",
+    "otaHeaderString": "FRZ1",
+    "manufacturerName": [
+      "Netica"
+    ],
+    "modelId": "FRZ1",
+    "releaseNotes": "FreezBee v0.1.9 : compatibilité avec les pompes à chaleur Frisquet Visio, meilleure gestion de la communication avec la chaudière sur réseau encombré, mises à jour 4× plus rapides"
   }
 ]
