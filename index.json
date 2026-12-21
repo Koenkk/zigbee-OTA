@@ -12184,5 +12184,15 @@
     "manufacturerCode": 5127,
     "sha512": "49254f9ffd381db67d0a0e3a746c5ac10115580b9e413034bd609d0edc7be0e541d866bd989e6ecd5207ef5521945b2279af269723074f230412bd1fa2e69e55",
     "otaHeaderString": "thirdreality"
+  },
+  {
+    "fileName": "Smart_Alarm_Keypad_OTA_8_1.00.08.ota",
+    "fileVersion": 8,
+    "fileSize": 272582,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/Smart_Alarm_Keypad_OTA_8_1.00.08.ota",
+    "imageType": 54280,
+    "manufacturerCode": 5127,
+    "sha512": "f2231de8204713fc16a6e842c56cb31d2c4d4b3ad1f886c4ec3e1ff6d4439aad6bca1968cdccd68cc2d467511c8b025b8c43dd40d4add1ed300271909ef30ea3",
+    "otaHeaderString": "thirdreality"
   }
 ]
