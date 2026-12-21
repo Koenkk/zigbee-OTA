@@ -12174,5 +12174,15 @@
     "otaHeaderString": "",
     "releaseNotes": "https://github.com/xyzroe/ZigUSB_C6/releases/tag/20517",
     "modelId": "ZigUSB_C6"
+  },
+  {
+    "fileName": "Smart_Alarm_Siren_OTA_7_1.00.07.ota",
+    "fileVersion": 7,
+    "fileSize": 270998,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/Smart_Alarm_Siren_OTA_7_1.00.07.ota",
+    "imageType": 54279,
+    "manufacturerCode": 5127,
+    "sha512": "49254f9ffd381db67d0a0e3a746c5ac10115580b9e413034bd609d0edc7be0e541d866bd989e6ecd5207ef5521945b2279af269723074f230412bd1fa2e69e55",
+    "otaHeaderString": "thirdreality"
   }
 ]
