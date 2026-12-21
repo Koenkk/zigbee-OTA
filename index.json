@@ -12194,5 +12194,15 @@
     "manufacturerCode": 5127,
     "sha512": "6a224ec01d3c1d5bcb5824e0e0daec8be3dfe9d48e09ead51cccdd4f7d5b4905f519fc6307d5060dad3b77b55345631c8eb698a9fe6a90d14f3304851eaf961b",
     "otaHeaderString": "thirdreality"
+  },
+  {
+    "fileName": "16cf-0201-00000041-ota_trv60x_zigbee_v1.0.1(Rev.3).bin",
+    "fileVersion": 65,
+    "fileSize": 234928,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Rti-Tek/16cf-0201-00000041-ota_trv60x_zigbee_v1.0.1(Rev.3).bin",
+    "imageType": 513,
+    "manufacturerCode": 5839,
+    "sha512": "180dceee293137e4f60c5fbc0a68898c5bf8cf39de87076095ef6939f0d0212ff473aa6a22d790ca876efbfef0de281c8351711b0edca6ba05c73398bd62e085",
+    "otaHeaderString": "Telink OTA Sample Usage"
   }
 ]
