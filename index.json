@@ -10316,20 +10316,6 @@
     "releaseNotes": "1. Optimized power consumption to extend battery life.\n2. Addressed known issues to improve device stability."
   },
   {
-    "fileName": "1141-022c-01403001-ZG303Z.zigbee",
-    "fileVersion": 20983809,
-    "fileSize": 132802,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/pvvx/1141-022c-01403001-ZG303Z.zigbee",
-    "imageType": 556,
-    "manufacturerCode": 4417,
-    "sha512": "562c5d1a131ee193362094140dd362b762b9062125cd119b4838f224802eef6bc841a5dc76deb883ea2e03881d956387c5c66bac6957fb09f1b8596ec9e376d1",
-    "otaHeaderString": "Sonoff:ZG-303Z-z",
-    "manufacturerName": [
-      "Sonoff"
-    ],
-    "modelId": "ZG-303Z-z"
-  },
-  {
     "fileName": "SAR70ZA_00000054_20260702.ota",
     "fileVersion": 84,
     "fileSize": 455106,
