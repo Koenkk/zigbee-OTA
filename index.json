@@ -12151,21 +12151,6 @@
     "otaHeaderString": "thirdreality"
   },
   {
-    "fileName": "freezbee-v0.1.9.ota",
-    "fileVersion": 265,
-    "fileSize": 250154,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Netica/freezbee-v0.1.9.ota",
-    "imageType": 0,
-    "manufacturerCode": 65535,
-    "sha512": "28db121e906f7603ecf5329c9052684d8bd8d27442b036ca209225376cb7b4cbaa5f7c9611224992a9a9721db30a818eefa9ffc6de338cb77b1a274c8407c1da",
-    "otaHeaderString": "FRZ1",
-    "manufacturerName": [
-      "Netica"
-    ],
-    "modelId": "FRZ1",
-    "releaseNotes": "FreezBee v0.1.9 : compatibilité avec les pompes à chaleur Frisquet Visio, meilleure gestion de la communication avec la chaudière sur réseau encombré, mises à jour 4× plus rapides"
-  },
-  {
     "fileName": "T_H_Sensor_Gen2_OTA_17_1.00.17.ota",
     "fileVersion": 17,
     "fileSize": 276070,
@@ -12216,5 +12201,20 @@
     "otaHeaderString": "ota-file-test",
     "modelId": "MINI-ZBRBS",
     "releaseNotes": "Improvements:\n1. Fixed an external switch issue introduced in firmware version V1.2.1."
+  },
+  {
+    "fileName": "freezbee-v0.1.10.ota",
+    "fileVersion": 266,
+    "fileSize": 250302,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Netica/freezbee-v0.1.10.ota",
+    "imageType": 0,
+    "manufacturerCode": 65535,
+    "sha512": "fff51b34e931b03db8be1855784b07860073a483dd27a922ba7e3687e4b302bc8f473ae13d2fa4b1fb095a41ef92bcc7138d5583ed9cd230d40baabf5e1a7eee",
+    "otaHeaderString": "FRZ1",
+    "manufacturerName": [
+      "Netica"
+    ],
+    "modelId": "FRZ1",
+    "releaseNotes": "FreezBee v0.1.10 : correction d’un bug pouvant bloquer la communication avec la chaudière jusqu’au redémarrage"
   }
 ]
