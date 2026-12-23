@@ -4453,16 +4453,6 @@
     "otaHeaderString": "temp_humi_sensor"
   },
   {
-    "fileName": "bl702_wall_plug_1.00.52.ota",
-    "fileVersion": 52,
-    "fileSize": 287558,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/ThirdReality/bl702_wall_plug_1.00.52.ota",
-    "imageType": 54198,
-    "manufacturerCode": 5127,
-    "sha512": "bb1777cff5fe2c4022d42e004f67abc8a54c99634f8ef8d15b2a543af245cc0fffb732c1425c04894d64128481644e4572db16dbabfeef899bd13569ff47876c",
-    "otaHeaderString": "temp_humi_sensor"
-  },
-  {
     "fileName": "100B-0123-01001000-PixelLumXL-EFR32MG21.zigbee",
     "fileVersion": 16781312,
     "fileSize": 434968,
@@ -4523,5 +4513,15 @@
     "manufacturerCode": 5127,
     "sha512": "49853bd00a77b27775b83ad7a121dd80187488b1c548f2eb922af74265950ccea7e777d4e21502923f06f9ea38a673fcdaca7d593342e9b87c53ca8abde0b447",
     "otaHeaderString": "temp_humi_sensor"
+  },
+  {
+    "fileName": "bl702_Wall_plug_1.00.60.ota",
+    "fileVersion": 60,
+    "fileSize": 290382,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/ThirdReality/bl702_Wall_plug_1.00.60.ota",
+    "imageType": 54198,
+    "manufacturerCode": 5127,
+    "sha512": "3d0e62a52e48e6dd6eabe2399fb2b16df99244051e033d94dc04aefb6536ef3b2c856e811e148ca85dc96562059b3c17ad6f96f3ac0d2d4517126e032c2b2e83",
+    "otaHeaderString": "thirdreality"
   }
 ]
