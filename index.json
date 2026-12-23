@@ -12204,5 +12204,17 @@
     "manufacturerCode": 5127,
     "sha512": "fc185bd7c35e8cd3307f55b6b469bf4e6471b5c3bb191d7bdf09c0e849bb195007a8a347b43e1ed4df39749f7719b8558ee9afaa4a8bd47c7bc5fb8c1c3d0c3a",
     "otaHeaderString": "thirdreality"
+  },
+  {
+    "fileName": "mini-zbrbs_v1.2.2.ota",
+    "fileVersion": 4610,
+    "fileSize": 314694,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/mini-zbrbs_v1.2.2.ota",
+    "imageType": 8209,
+    "manufacturerCode": 4742,
+    "sha512": "215a5755215ed4af5db6c9490fe518ba0b18f5be26d1eb14fbbeb26189a4f2e43e018d0f7f4493e015c9315a798470b9c2aeda85159b4e449045843232a39d84",
+    "otaHeaderString": "ota-file-test",
+    "modelId": "MINI-ZBRBS",
+    "releaseNotes": "Improvements:\n1. Fixed an external switch issue introduced in firmware version V1.2.1."
   }
 ]
