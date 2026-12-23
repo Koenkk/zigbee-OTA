@@ -7593,16 +7593,6 @@
     "otaHeaderString": "Telink OTA Sample Usage"
   },
   {
-    "fileName": "Smart_Soil_Moisture_Sensor_Gen2_v1.00.21.ota",
-    "fileVersion": 21,
-    "fileSize": 264830,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/Smart_Soil_Moisture_Sensor_Gen2_v1.00.21.ota",
-    "imageType": 54207,
-    "manufacturerCode": 5127,
-    "sha512": "8f9d157f200bc30e5bb541c350c4907bc633e1c731764c8de3afc20d9bfcb0b69abb3c4c699572c39d3569811b33ffb77729c531ecbde4e867196a83dd4d20b2",
-    "otaHeaderString": "temp_humi_sensor"
-  },
-  {
     "fileName": "HS1SA-E-PLUS-120BA080-20260311-Release.ota",
     "fileVersion": 34,
     "fileSize": 214938,
@@ -12216,5 +12206,15 @@
     ],
     "modelId": "FRZ1",
     "releaseNotes": "FreezBee v0.1.10 : correction d’un bug pouvant bloquer la communication avec la chaudière jusqu’au redémarrage"
+  },
+  {
+    "fileName": "Soil_Sensor_Gen2_OTA_28_1.00.28.ota",
+    "fileVersion": 28,
+    "fileSize": 277046,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/Soil_Sensor_Gen2_OTA_28_1.00.28.ota",
+    "imageType": 54207,
+    "manufacturerCode": 5127,
+    "sha512": "d07a73f0e533ba9aad78b875cc03917944ca1d60dec6e7cd5cbff05c2fa40034f23407a2064b313bbd138c88a1ac09d08a5f86d436fdca8694adf876f9293886",
+    "otaHeaderString": "thirdreality"
   }
 ]
