@@ -12094,16 +12094,6 @@
     "releaseNotes": "\"Fix tech bug.\" -> Should prevent the relay from randomly switching on and off by itself"
   },
   {
-    "fileName": "bl702_Dual_plug_1.00.60.ota",
-    "fileVersion": 60,
-    "fileSize": 290458,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/bl702_Dual_plug_1.00.60.ota",
-    "imageType": 54197,
-    "manufacturerCode": 5127,
-    "sha512": "d30c2f72e9788fe798ccd035c5c942d68d1e1399f2bbd51d2faad995e7a3384289db80132540fa7d1d090632e1512698f09c102b56bb1e7c0efd9fd1c3f9d2c7",
-    "otaHeaderString": "thirdreality"
-  },
-  {
     "fileName": "100B-0123-01001202-PixelLumXL-EFR32MG21.zigbee",
     "fileVersion": 16781826,
     "fileSize": 437320,
@@ -12203,6 +12193,16 @@
     "imageType": 54198,
     "manufacturerCode": 5127,
     "sha512": "44a8b73ec0302a084c97666eda8c36f674235693528edf71204d760d4f15a1f9961eb26bfbcb7dee4e8a04275d4ca6a76342f294c35fcc4a73618c4674917138",
+    "otaHeaderString": "thirdreality"
+  },
+  {
+    "fileName": "bl702_Dual_plug_1.00.62.ota",
+    "fileVersion": 62,
+    "fileSize": 291142,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/bl702_Dual_plug_1.00.62.ota",
+    "imageType": 54197,
+    "manufacturerCode": 5127,
+    "sha512": "fc185bd7c35e8cd3307f55b6b469bf4e6471b5c3bb191d7bdf09c0e849bb195007a8a347b43e1ed4df39749f7719b8558ee9afaa4a8bd47c7bc5fb8c1c3d0c3a",
     "otaHeaderString": "thirdreality"
   }
 ]
