@@ -3800,19 +3800,6 @@
     "otaHeaderString": "DR1175r1v02--JN5169--ENCRYPTED00"
   },
   {
-    "fileName": "20260518142429_OTA_lumi.sensor_ht.agl001_0.0.0_1641_20260518_0DFD70.ota",
-    "fileVersion": 4137,
-    "fileSize": 624570,
-    "originalUrl": "https://cdn.aqara.com/cdn/opencloud-product/mainland/product-firmware/prd/lumi.sensor_ht.agl001/20260518142429_OTA_lumi.sensor_ht.agl001_0.0.0_1641_20260518_0DFD70.ota",
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Lumi/20260518142429_OTA_lumi.sensor_ht.agl001_0.0.0_1641_20260518_0DFD70.ota",
-    "imageType": 9744,
-    "manufacturerCode": 4447,
-    "sha512": "be31d72eb21ee697bd826857044a0de057c27ab089dd386e7edbd0c4157c0fba1492271396f92ce4c3dc7bc49a3ae471d2a4c6aae644346f0daba4af5a424ba9",
-    "otaHeaderString": "Aqara OTA Image",
-    "modelId": "lumi.sensor_ht.agl001",
-    "releaseNotes": "Fixes integer-truncated temperature/humidity reports being interleaved with precise ones"
-  },
-  {
     "fileName": "mini-zbdim_v1.0.5.ota",
     "fileVersion": 4101,
     "fileSize": 236032,
@@ -4523,5 +4510,17 @@
     "manufacturerCode": 5127,
     "sha512": "8f9d157f200bc30e5bb541c350c4907bc633e1c731764c8de3afc20d9bfcb0b69abb3c4c699572c39d3569811b33ffb77729c531ecbde4e867196a83dd4d20b2",
     "otaHeaderString": "temp_humi_sensor"
+  },
+  {
+    "fileName": "20261125225057_lumi.sensor_ht.agl001_0.0.0_1643_encrypt.ota",
+    "fileVersion": 4139,
+    "fileSize": 642218,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Lumi/20261125225057_lumi.sensor_ht.agl001_0.0.0_1643_encrypt.ota",
+    "imageType": 9744,
+    "manufacturerCode": 4447,
+    "sha512": "beddb4fdc3fad604078489692ac0da34f41c016377eb561ecc07323c30d351a9ebf3232f8caa02852cd629142ee379c74c6fb0c646bd14c1e1801ab710b8afa5",
+    "otaHeaderString": "Aqara OTA Image",
+    "modelId": "lumi.sensor_ht.agl001",
+    "releaseNotes": "Add new Thermostat Mode attributes, fix floating point setpoint, define supported hvac_modes & fan_modes"
   }
 ]

@@ -11293,18 +11293,6 @@
     "releaseNotes": "V5.00: power-factor based relay OFF timing for inductive loads"
   },
   {
-    "fileName": "20261125225057_lumi.sensor_ht.agl001_0.0.0_1643_encrypt.ota",
-    "fileVersion": 4139,
-    "fileSize": 642218,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Lumi/20261125225057_lumi.sensor_ht.agl001_0.0.0_1643_encrypt.ota",
-    "imageType": 9744,
-    "manufacturerCode": 4447,
-    "sha512": "beddb4fdc3fad604078489692ac0da34f41c016377eb561ecc07323c30d351a9ebf3232f8caa02852cd629142ee379c74c6fb0c646bd14c1e1801ab710b8afa5",
-    "otaHeaderString": "Aqara OTA Image",
-    "modelId": "lumi.sensor_ht.agl001",
-    "releaseNotes": "Add new Thermostat Mode attributes, fix floating point setpoint, define supported hvac_modes & fan_modes"
-  },
-  {
     "fileName": "mini-zbdim_v1.0.7.ota",
     "fileVersion": 4103,
     "fileSize": 252504,
@@ -12226,5 +12214,17 @@
     "manufacturerCode": 5127,
     "sha512": "31bc79e52c4d30c83e2694bf8897c9c8e7d7b07b8bda2382bf54bbc606c319273d57b201cf2204889616314c195d54791086483fa21a6087c3e470795300d674",
     "otaHeaderString": "thirdreality"
+  },
+  {
+    "fileName": "20261221222232_lumi.sensor_ht.agl001_0.0.0_1645_encrypt.ota",
+    "fileVersion": 4141,
+    "fileSize": 647274,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Lumi/20261221222232_lumi.sensor_ht.agl001_0.0.0_1645_encrypt.ota",
+    "imageType": 9744,
+    "manufacturerCode": 4447,
+    "sha512": "306a1ef2c3bf49ec46b39276f935d71408c0136eb4e8e3453d9fbcc10e2667b4ebfef8a81a09e65e072ee8da41087d7ad159c1dd4dc0c103a4ed417abd35aab9",
+    "otaHeaderString": "Aqara OTA Image",
+    "modelId": "lumi.sensor_ht.agl001",
+    "releaseNotes": "Fix 0xFCC0 reporting stopping after the daily TC link key request on non-Aqara coordinators; a mode change from the coordinator applies the stored setpoint of that mode"
   }
 ]
