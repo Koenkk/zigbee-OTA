@@ -12216,5 +12216,15 @@
     "manufacturerCode": 5127,
     "sha512": "d07a73f0e533ba9aad78b875cc03917944ca1d60dec6e7cd5cbff05c2fa40034f23407a2064b313bbd138c88a1ac09d08a5f86d436fdca8694adf876f9293886",
     "otaHeaderString": "thirdreality"
+  },
+  {
+    "fileName": "bl702_Wall_plug_gen2_1.00.62.ota",
+    "fileVersion": 62,
+    "fileSize": 291126,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/bl702_Wall_plug_gen2_1.00.62.ota",
+    "imageType": 54288,
+    "manufacturerCode": 5127,
+    "sha512": "31bc79e52c4d30c83e2694bf8897c9c8e7d7b07b8bda2382bf54bbc606c319273d57b201cf2204889616314c195d54791086483fa21a6087c3e470795300d674",
+    "otaHeaderString": "thirdreality"
   }
 ]
