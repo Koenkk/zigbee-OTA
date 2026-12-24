@@ -3327,13 +3327,13 @@
     "otaHeaderString": ""
   },
   {
-    "fileName": "1141-022c-01393001-ZG303Z.zigbee",
-    "fileVersion": 20525057,
-    "fileSize": 132722,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/pvvx/1141-022c-01393001-ZG303Z.zigbee",
+    "fileName": "1141-022c-01403001-ZG303Z.zigbee",
+    "fileVersion": 20983809,
+    "fileSize": 132802,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/pvvx/1141-022c-01403001-ZG303Z.zigbee",
     "imageType": 556,
     "manufacturerCode": 4417,
-    "sha512": "d01dd29c1347b73888ab9fb09a688ac1209fa3ff8ee7ad3e76000e0316cd2a1b82cb1e80f1c3ac8fbe2d3aa6c168563951ab6c6eed41ddd5f57f66816f4e4d48",
+    "sha512": "562c5d1a131ee193362094140dd362b762b9062125cd119b4838f224802eef6bc841a5dc76deb883ea2e03881d956387c5c66bac6957fb09f1b8596ec9e376d1",
     "otaHeaderString": "Sonoff:ZG-303Z-z",
     "manufacturerName": [
       "Sonoff"
