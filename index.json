@@ -6155,36 +6155,6 @@
     "releaseNotes": "1.Fix bug network leave related with green power device commission.\r\n2.Fix abnormal reboot caused by network status.\r\n3.Upgrade Zigbee stack to latest version 3.7.1.2. \r\n4.Support using recall scene to turn off plug in Hue system."
   },
   {
-    "fileName": "ZLinky_router_v17.ota",
-    "fileVersion": 17,
-    "fileSize": 248078,
-    "originalUrl": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/download/v17.0/ZLinky_router_v17.ota",
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/LiXee/ZLinky_router_v17.ota",
-    "imageType": 1,
-    "manufacturerCode": 4151,
-    "sha512": "1f2c6b23659279f4a32a100d9563d481cbd45526cec251a62d053acd75bd4cdea440f62c8ec2d28cdfc2c71fe704f9dc5a484000e3a9389b264c9860184a4cf4",
-    "otaHeaderString": "OM15081-RTR-JN5189-0000000000000",
-    "releaseNotes": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/tag/v17.0",
-    "manufacturerName": [
-      "LiXee"
-    ]
-  },
-  {
-    "fileName": "ZLinky_router_v17_limited.ota",
-    "fileVersion": 17,
-    "fileSize": 248078,
-    "originalUrl": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/download/v17.0/ZLinky_router_v17_limited.ota",
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/LiXee/ZLinky_router_v17_limited.ota",
-    "imageType": 2,
-    "manufacturerCode": 4151,
-    "sha512": "4ce5b3acfff5aa61fa95d21304d133a7f93f102103c3f120b6126cfabae80a92c920a6f64e511008e867af13424db262847c9e4e7202a8b1e9b4b03ac4076988",
-    "otaHeaderString": "OM15081-RTR-LIMITED-JN5189-00000",
-    "releaseNotes": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/tag/v17.0",
-    "manufacturerName": [
-      "LiXee"
-    ]
-  },
-  {
     "fileName": "128b-0002-030C-700_nodon_sin_4_2_20_fw_antenna_V030C.zigbee",
     "fileVersion": 780,
     "fileSize": 426384,
@@ -12212,5 +12182,35 @@
     "otaHeaderString": "Aqara OTA Image",
     "modelId": "lumi.sensor_ht.agl001",
     "releaseNotes": "Fix 0xFCC0 reporting stopping after the daily TC link key request on non-Aqara coordinators; a mode change from the coordinator applies the stored setpoint of that mode"
+  },
+  {
+    "fileName": "ZLinky_router_v18.ota",
+    "fileVersion": 18,
+    "fileSize": 248142,
+    "originalUrl": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/download/v18.0/ZLinky_router_v18.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/LiXee/ZLinky_router_v18.ota",
+    "imageType": 1,
+    "manufacturerCode": 4151,
+    "sha512": "81a53a92bb10e4dde004fac16944fc5ad4ca2881caad5486a0818109e37c6c0e724cb5b4212616d4e57b078107ce717c58830ef67dd80e1f0e9ea8bacd440d5e",
+    "otaHeaderString": "OM15081-RTR-JN5189-0000000000000",
+    "releaseNotes": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/tag/v18.0",
+    "manufacturerName": [
+      "LiXee"
+    ]
+  },
+  {
+    "fileName": "ZLinky_router_v18_limited.ota",
+    "fileVersion": 18,
+    "fileSize": 248142,
+    "originalUrl": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/download/v18.0/ZLinky_router_v18_limited.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/LiXee/ZLinky_router_v18_limited.ota",
+    "imageType": 2,
+    "manufacturerCode": 4151,
+    "sha512": "f6e3673c8da1712696602404f42ee7e874d002741ba0b24a638e2bd2ba8ff2e90fa9574caa5433c1145d86a866a412b222680fb5422c187a849345538eec9cca",
+    "otaHeaderString": "OM15081-RTR-LIMITED-JN5189-00000",
+    "releaseNotes": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/tag/v18.0",
+    "manufacturerName": [
+      "LiXee"
+    ]
   }
 ]

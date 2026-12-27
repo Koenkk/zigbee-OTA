@@ -1546,36 +1546,6 @@
     "releaseNotes": "1. Add the \"startuponoff\" attribute.\r\n2. After a successful OTA, the socket maintains its previous state."
   },
   {
-    "fileName": "ZLinky_router_v16.ota",
-    "fileVersion": 16,
-    "fileSize": 245886,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/LiXee/ZLinky_router_v16.ota",
-    "imageType": 1,
-    "manufacturerCode": 4151,
-    "sha512": "562b9598ad436ff31fc4b981c1406cdb99822e472689229ca5f0c8687d17e28df32d07ec7238562a3a22f1495a97ae722e1012aad1735eeba97a6d8b6185379f",
-    "otaHeaderString": "OM15081-RTR-JN5189-0000000000000",
-    "originalUrl": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/download/v16.0/ZLinky_router_v16.ota",
-    "manufacturerName": [
-      "LiXee"
-    ],
-    "releaseNotes": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/tag/v16.0"
-  },
-  {
-    "fileName": "ZLinky_router_v16_limited.ota",
-    "fileVersion": 16,
-    "fileSize": 245886,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/LiXee/ZLinky_router_v16_limited.ota",
-    "imageType": 2,
-    "manufacturerCode": 4151,
-    "sha512": "8e3143c62442cb0ccab768b94e791f651a8c40c951e033473c52eb8e34e6d3dd22f4f3e57e42281e0ce72a73d60e956b256414462ce402c02a40a932eb3a0217",
-    "otaHeaderString": "OM15081-RTR-LIMITED-JN5189-00000",
-    "originalUrl": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/download/v16.0/ZLinky_router_v16_limited.ota",
-    "manufacturerName": [
-      "LiXee"
-    ],
-    "releaseNotes": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/tag/v16.0"
-  },
-  {
     "fileName": "128b-0002-0305-700_nodon_sin_4_2_20_fw_V0305.zigbee",
     "fileVersion": 773,
     "fileSize": 415960,
@@ -4522,5 +4492,35 @@
     "otaHeaderString": "Aqara OTA Image",
     "modelId": "lumi.sensor_ht.agl001",
     "releaseNotes": "Add new Thermostat Mode attributes, fix floating point setpoint, define supported hvac_modes & fan_modes"
+  },
+  {
+    "fileName": "ZLinky_router_v17.ota",
+    "fileVersion": 17,
+    "fileSize": 248078,
+    "originalUrl": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/download/v17.0/ZLinky_router_v17.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/LiXee/ZLinky_router_v17.ota",
+    "imageType": 1,
+    "manufacturerCode": 4151,
+    "sha512": "1f2c6b23659279f4a32a100d9563d481cbd45526cec251a62d053acd75bd4cdea440f62c8ec2d28cdfc2c71fe704f9dc5a484000e3a9389b264c9860184a4cf4",
+    "otaHeaderString": "OM15081-RTR-JN5189-0000000000000",
+    "releaseNotes": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/tag/v17.0",
+    "manufacturerName": [
+      "LiXee"
+    ]
+  },
+  {
+    "fileName": "ZLinky_router_v17_limited.ota",
+    "fileVersion": 17,
+    "fileSize": 248078,
+    "originalUrl": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/download/v17.0/ZLinky_router_v17_limited.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/LiXee/ZLinky_router_v17_limited.ota",
+    "imageType": 2,
+    "manufacturerCode": 4151,
+    "sha512": "4ce5b3acfff5aa61fa95d21304d133a7f93f102103c3f120b6126cfabae80a92c920a6f64e511008e867af13424db262847c9e4e7202a8b1e9b4b03ac4076988",
+    "otaHeaderString": "OM15081-RTR-LIMITED-JN5189-00000",
+    "releaseNotes": "https://github.com/fairecasoimeme/Zlinky_TIC/releases/tag/v17.0",
+    "manufacturerName": [
+      "LiXee"
+    ]
   }
 ]
