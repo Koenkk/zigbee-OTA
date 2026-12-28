@@ -12212,5 +12212,16 @@
     "manufacturerName": [
       "LiXee"
     ]
+  },
+  {
+    "fileName": "SN-MG22-ZB01P-01-v2.2.2.ota",
+    "fileVersion": 8706,
+    "fileSize": 271528,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/SN-MG22-ZB01P-01-v2.2.2.ota",
+    "imageType": 2054,
+    "manufacturerCode": 4742,
+    "sha512": "9f6f5436f6af38095d5324b1cb57536d8c75f3fae0b3299c0cfba7c90370ad092959cd83706b15b3788d3ff75ae1d11b538706db563e2c8e96a75837987c04da",
+    "otaHeaderString": "ota-file-test",
+    "releaseNotes": "New Features:\n1. Added Zigbee Binding support:\n- Single-click alternates between sending On and Off commands.\n- Long-press alternates between sending Level Control Up and Down commands.\n2. Added support for configuring the SwitchActions attribute (ID: 0x0010) via the On/Off Switch Configuration cluster (ID: 0x0007).\n\nZ2M supported values:\n- 0 (default, corresponding to OnOff)\n- 1 (corresponding to OffOn)\n- 2 (corresponding to Toggle)\n\nImprovements:\n1. Further optimized power consumption."
   }
 ]
