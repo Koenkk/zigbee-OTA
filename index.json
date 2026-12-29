@@ -12223,5 +12223,21 @@
     "sha512": "5db12283f9e6a14018a1fe49c41b6d3d2bc09946bcff18344c23d60a60e562431af11de5945b099ff592fceb5fc391b44cd2094fff24decd66d11b302c98b90e",
     "otaHeaderString": "Telink OTA Sample Usage",
     "releaseNotes": "New Features:\n1. Added a valve opening attribute for Home Assistant (HA), allowing users to view the current valve position and heating status.\n\nImprovements:\n1. Optimized the Adaptive Mode algorithm for more precise regulation.\n2. Optimized network connection stability."
+  },
+  {
+    "fileName": "heatpump_zigbee_1.1.4.ota",
+    "fileVersion": 16843776,
+    "fileSize": 664910,
+    "originalUrl": "https://github.com/lagomcontrol/esphome_zigbee_heatpump_module/releases/download/v1.1.4/heatpump_zigbee_1.1.4.ota",
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/LagomControl/heatpump_zigbee_1.1.4.ota",
+    "imageType": 19528,
+    "manufacturerCode": 4891,
+    "sha512": "dd74046d09fea582f9c11667a83173ed6be09d4637cd13e79a550b464d5daecd524095642cff1e798bf4f72bded2ee72bc088cdf7eca253d9217506cb8e1512e",
+    "otaHeaderString": "LC-HP-ZB1 1.1.4",
+    "manufacturerName": [
+      "Lagom Control"
+    ],
+    "modelId": "LC-HP-ZB1",
+    "releaseNotes": "https://github.com/lagomcontrol/esphome_zigbee_heatpump_module/releases/tag/v1.1.4"
   }
 ]
