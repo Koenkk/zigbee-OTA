@@ -2214,16 +2214,6 @@
     "originalUrl": "https://otau.meethue.com/storage/ZGB_100B_0121/c4cba7cc-7784-4b20-88db-df8e82ddb487/100B-0121-02004D27-Switch-EFR32MG22-40xf.zigbee"
   },
   {
-    "fileName": "snzb-01m_v1.0.5.ota",
-    "fileVersion": 4101,
-    "fileSize": 193360,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Sonoff/snzb-01m_v1.0.5.ota",
-    "imageType": 2062,
-    "manufacturerCode": 4742,
-    "sha512": "0ac93af2c1ad69ef9ba3fd923de018f1a1efee2f8c9795372495706b201b4bd4aca2cf3b6cc3046e81a78b7de747ce57f0ae1e42638953983c22a2fc300c5b9a",
-    "otaHeaderString": "FIRMWARE"
-  },
-  {
     "fileName": "VZM36_1.01-Beta.ota",
     "fileVersion": 67174657,
     "fileSize": 237938,
@@ -4522,5 +4512,15 @@
     "sha512": "b3b0c0c118b4ebf9fe4a6063e5bc48e3f126ce574d2c07fac0a54ee234814254f085135e3d5a1ee95773b0ba551aadad42204bc2c423923d97b16075879f83b1",
     "otaHeaderString": "Telink OTA Sample Usage",
     "releaseNotes": "1. Improved heating percentage calculations for more accurate historical records.\n2. Optimised Zigbee reconnection to reduce waiting times after prolonged disconnections.\n3. Improved error recovery to enhance device stability."
+  },
+  {
+    "fileName": "snzb-01m_v1.1.0.ota",
+    "fileVersion": 4352,
+    "fileSize": 193632,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Sonoff/snzb-01m_v1.1.0.ota",
+    "imageType": 2062,
+    "manufacturerCode": 4742,
+    "sha512": "7fcdc207b28979930d179f904fefac18ed1ddbd9c5a6098dfa49da5dff46c6f8b51bf09cee26634a31705ef0c1e821cb11a07b4604149423a86e45273f863127",
+    "otaHeaderString": "FIRMWARE"
   }
 ]

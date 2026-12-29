@@ -7585,16 +7585,6 @@
     "otaHeaderString": ""
   },
   {
-    "fileName": "snzb-01m_v1.1.0.ota",
-    "fileVersion": 4352,
-    "fileSize": 193632,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/snzb-01m_v1.1.0.ota",
-    "imageType": 2062,
-    "manufacturerCode": 4742,
-    "sha512": "7fcdc207b28979930d179f904fefac18ed1ddbd9c5a6098dfa49da5dff46c6f8b51bf09cee26634a31705ef0c1e821cb11a07b4604149423a86e45273f863127",
-    "otaHeaderString": "FIRMWARE"
-  },
-  {
     "fileName": "20240731113643_OTA_lumi.switch.acn040_0.0.0_0029_20240729_746A00.ota",
     "fileVersion": 29,
     "fileSize": 292640,
@@ -12239,5 +12229,16 @@
     ],
     "modelId": "LC-HP-ZB1",
     "releaseNotes": "https://github.com/lagomcontrol/esphome_zigbee_heatpump_module/releases/tag/v1.1.4"
+  },
+  {
+    "fileName": "SN-TLSR8656-01M-01-v1.1.1.ota",
+    "fileVersion": 4353,
+    "fileSize": 200624,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/SN-TLSR8656-01M-01-v1.1.1.ota",
+    "imageType": 2062,
+    "manufacturerCode": 4742,
+    "sha512": "50f6b4ea291126cf66d7f772c7068c3ef1c4876d60b1c0278871ef14b1a757b03bda8b06c5293b4b54238696bf299a351f90f7826a5a70422092d2d1bc7c7b6e",
+    "otaHeaderString": "FIRMWARE",
+    "releaseNotes": "New Features:\n1. Added support for independently configuring the single-press action of each of the four buttons (endpoints 1–4) when controlling bound devices, via the SwitchActions attribute (0x0010) in the On/Off Switch Configuration cluster (0x0007).\n\nZ2M supported values:\n- 0 (default, corresponding to OnOff)\n- 1 (corresponding to OffOn)\n- 2 (corresponding to Toggle)\n\nImprovements:\n1. Improved the reliability of controlling multiple bound lights, including consecutive button presses and brightness adjustments.\n2. Improved the recovery of bound device control after reconnecting to the Zigbee network.\n3. Further optimized power consumption."
   }
 ]
