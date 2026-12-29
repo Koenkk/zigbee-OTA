@@ -11124,17 +11124,6 @@
     "otaHeaderString": "vzm32-sn_mmWave"
   },
   {
-    "fileName": "SN-TLSR8258-TRV-01-v1.1.3.ota",
-    "fileVersion": 4355,
-    "fileSize": 295856,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/SN-TLSR8258-TRV-01-v1.1.3.ota",
-    "imageType": 900,
-    "manufacturerCode": 4742,
-    "sha512": "b3b0c0c118b4ebf9fe4a6063e5bc48e3f126ce574d2c07fac0a54ee234814254f085135e3d5a1ee95773b0ba551aadad42204bc2c423923d97b16075879f83b1",
-    "otaHeaderString": "Telink OTA Sample Usage",
-    "releaseNotes": "1. Improved heating percentage calculations for more accurate historical records.\n2. Optimised Zigbee reconnection to reduce waiting times after prolonged disconnections.\n3. Improved error recovery to enhance device stability."
-  },
-  {
     "fileName": "6565-021d-10183001-qs_zigbee_sec02_zrd.zigbee",
     "fileVersion": 270020609,
     "fileSize": 210914,
@@ -12223,5 +12212,16 @@
     "manufacturerCode": 4659,
     "sha512": "e0dea77c67c83a1a55ea4dff848766913eae394fb79e35679e8b65c0addcb7f43bd9806af0f7315813e9c708eb64c800cd71d78c1b0bbbbe6cb8f1ca7b0f6afe",
     "otaHeaderString": "Telink OTA Sample Usage"
+  },
+  {
+    "fileName": "SN-TLSR8258-TRV-01-v1.1.6.ota",
+    "fileVersion": 4358,
+    "fileSize": 296480,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/SN-TLSR8258-TRV-01-v1.1.6.ota",
+    "imageType": 900,
+    "manufacturerCode": 4742,
+    "sha512": "5db12283f9e6a14018a1fe49c41b6d3d2bc09946bcff18344c23d60a60e562431af11de5945b099ff592fceb5fc391b44cd2094fff24decd66d11b302c98b90e",
+    "otaHeaderString": "Telink OTA Sample Usage",
+    "releaseNotes": "New Features:\n1. Added a valve opening attribute for Home Assistant (HA), allowing users to view the current valve position and heating status.\n\nImprovements:\n1. Optimized the Adaptive Mode algorithm for more precise regulation.\n2. Optimized network connection stability."
   }
 ]
