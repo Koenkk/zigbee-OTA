@@ -3767,8 +3767,9 @@
     "otaHeaderString": "Jasco 45857 image",
     "originalUrl": "http://eu.salusconnect.io/download/firmware/3319b501-98f3-4337-afbe-8d04bb9938bc/45857_00000006.tar.gz",
     "manufacturerName": [
-      "SalusControls"
-    ]
+      "Jasco Products"
+    ],
+    "modelId": "45857"
   },
   {
     "fileName": "Jasco_5_0_1_OnOff_45856_v6.ota",
@@ -3781,8 +3782,9 @@
     "otaHeaderString": "Jasco 45856 image",
     "originalUrl": "http://eu.salusconnect.io/download/firmware/a65779cd-13cd-41e5-a7e0-5346f24a0f62/45856_00000006.tar.gz",
     "manufacturerName": [
-      "SalusControls"
-    ]
+      "Jasco Products"
+    ],
+    "modelId": "45856"
   },
   {
     "fileName": "PumpWC_20170614V11_CRC.ota",
