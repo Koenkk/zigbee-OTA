@@ -4522,5 +4522,15 @@
     "manufacturerCode": 4742,
     "sha512": "7fcdc207b28979930d179f904fefac18ed1ddbd9c5a6098dfa49da5dff46c6f8b51bf09cee26634a31705ef0c1e821cb11a07b4604149423a86e45273f863127",
     "otaHeaderString": "FIRMWARE"
+  },
+  {
+    "fileName": "DLM300Z_OTA_ENC_V8_ENC.ota",
+    "fileVersion": 8,
+    "fileSize": 173246,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images1/Jennic/DLM300Z_OTA_ENC_V8_ENC.ota",
+    "imageType": 4101,
+    "manufacturerCode": 4151,
+    "sha512": "e54631f1ed754cd5025ec9f0493a59ad6b03987968cc2f7013cd85f6e09d734652bb81500c62a0ae671bc70029db368719524f03929a514e981a7cf66ed6a19e",
+    "otaHeaderString": "DR1175r1v02--JN5169--ENCRYPTED00"
   }
 ]

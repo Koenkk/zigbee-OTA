@@ -1283,16 +1283,6 @@
     "otaHeaderString": "DR1175r1v02--JN5169--ENCRYPTED00"
   },
   {
-    "fileName": "DLM300Z_OTA_ENC_V8_ENC.ota",
-    "fileVersion": 8,
-    "fileSize": 173246,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Jennic/DLM300Z_OTA_ENC_V8_ENC.ota",
-    "imageType": 4101,
-    "manufacturerCode": 4151,
-    "sha512": "e54631f1ed754cd5025ec9f0493a59ad6b03987968cc2f7013cd85f6e09d734652bb81500c62a0ae671bc70029db368719524f03929a514e981a7cf66ed6a19e",
-    "otaHeaderString": "DR1175r1v02--JN5169--ENCRYPTED00"
-  },
-  {
     "fileName": "DMS300Z_OTA_ENC_V3_ENC.ota",
     "fileVersion": 3,
     "fileSize": 177790,
@@ -12268,5 +12258,16 @@
     "manufacturerCode": 5127,
     "sha512": "5254b8c742bddb47ac59c7555cac5d8d056187fe3471a3baba657336593ed3980ebe3c70697932cad5322a2feda9a7ac48c901b856a037da92c10dce3a2b2008",
     "otaHeaderString": "thirdreality"
+  },
+  {
+    "fileName": "DLM300Z_OTA_ENC_V10_ENC.ota",
+    "fileVersion": 10,
+    "fileSize": 179694,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Jennic/DLM300Z_OTA_ENC_V10_ENC.ota",
+    "imageType": 4101,
+    "manufacturerCode": 4151,
+    "sha512": "c45650fb57ccfef1eaae85d0cc23cf3bbe93a3888bd819de96ceb46d7e48b653fd36bd5170ed99f6b6c678663694cfce09ebb3acba8b9227c26f15ecf4e13eb2",
+    "otaHeaderString": "DR1175r1v02--JN5169--ENCRYPTED00",
+    "releaseNotes": "V10.00: improved stability of the module and door lock communication, more accurate lock/unlock and PIN code notifications"
   }
 ]
