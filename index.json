@@ -12258,5 +12258,15 @@
     ],
     "modelId": "LC-CF-ZB1",
     "releaseNotes": "https://github.com/lagomcontrol/esphome_zigbee_ceilingfan_module/releases/tag/v1.0.2"
+  },
+  {
+    "fileName": "kitchen_OTA_29_1.00.29.ota",
+    "fileVersion": 29,
+    "fileSize": 302846,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/kitchen_OTA_29_1.00.29.ota",
+    "imageType": 54285,
+    "manufacturerCode": 5127,
+    "sha512": "5254b8c742bddb47ac59c7555cac5d8d056187fe3471a3baba657336593ed3980ebe3c70697932cad5322a2feda9a7ac48c901b856a037da92c10dce3a2b2008",
+    "otaHeaderString": "thirdreality"
   }
 ]
